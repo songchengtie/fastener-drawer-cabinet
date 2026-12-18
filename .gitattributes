@@ -1,0 +1,6 @@
+*.stl binary
+*.3mf binary
+*.STEP binary
+*.SLDPRT binary
+*.SLDASM binary
+*.png binary
